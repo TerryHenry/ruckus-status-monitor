@@ -1,0 +1,52 @@
+name: RUCKUS status monitor
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub may start scheduled runs a few minutes late
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Open and close a test issue to check that the email arrives"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # commit state.json
+  issues: write     # alerts
+  actions: write    # keep-alive below
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check status page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: python3 monitor.py ${{ inputs.test && '--test' || '' }}
+
+      - name: Save state
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Update status state"
+            git push
+          fi
+
+      # GitHub turns off scheduled workflows in public repos after 60 days
+      # without activity. Re-enabling the workflow through the API resets that.
+      - name: Keep schedule alive
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/monitor.yml/enable"
