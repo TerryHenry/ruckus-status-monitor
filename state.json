@@ -1,0 +1,174 @@
+{
+ "fails": 0,
+ "issue": null,
+ "states": {
+  "RUCKUS AI / AI Assurance / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS AI / AI Assurance / Europe": {
+   "state": "operational",
+   "summary": "Historical Analytics Data Gap"
+  },
+  "RUCKUS AI / AI Assurance / North America": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS AI / Business Insights / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS AI / Business Insights / Europe": {
+   "state": "operational",
+   "summary": "Historical Analytics Data Gap"
+  },
+  "RUCKUS AI / Business Insights / North America": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS CloudPath / Authentication / Asia Pacific": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Authentication / Europe": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Authentication / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Core API / Asia Pacific": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Core API / Europe": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Core API / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Enrollment Portal / Asia Pacific": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Enrollment Portal / Europe": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Enrollment Portal / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Licensing & Updates / Asia Pacific": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Licensing & Updates / Europe": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS CloudPath / Licensing & Updates / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS One / APIs / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / APIs / Europe": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / APIs / North America": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Admin Portal / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Admin Portal / Europe": {
+   "state": "operational",
+   "summary": "Resolved: RUCKUS One Admin Portal Access Disruption"
+  },
+  "RUCKUS One / Admin Portal / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS One / Analytics / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Analytics / Europe": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS One / Analytics / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS One / Authentication / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Authentication / Europe": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Authentication / North America": {
+   "state": "operational",
+   "summary": "Correction - Component Classification"
+  },
+  "RUCKUS One / Connectivity / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Connectivity / Europe": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Connectivity / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS One / Device Management / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Device Management / Europe": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Device Management / North America": {
+   "state": "operational",
+   "summary": "Service Restored"
+  },
+  "RUCKUS One / Licensing / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Licensing / Europe": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Licensing / North America": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Notifications / Asia Pacific": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Notifications / Europe": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  },
+  "RUCKUS One / Notifications / North America": {
+   "state": "operational",
+   "summary": "Maintenance Completed"
+  }
+ }
+}
