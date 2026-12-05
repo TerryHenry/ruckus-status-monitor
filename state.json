@@ -1,6 +1,6 @@
 {
  "fails": 0,
- "issue": null,
+ "issue": 2,
  "states": {
   "RUCKUS AI / AI Assurance / Asia Pacific": {
    "state": "operational",
@@ -107,8 +107,8 @@
    "summary": "Service Restored"
   },
   "RUCKUS One / Analytics / North America": {
-   "state": "operational",
-   "summary": "Service Restored"
+   "state": "degraded",
+   "summary": "Performance Degradation - Recovery Update"
   },
   "RUCKUS One / Authentication / Asia Pacific": {
    "state": "operational",
