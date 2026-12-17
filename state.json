@@ -92,7 +92,7 @@
   },
   "RUCKUS One / Admin Portal / Europe": {
    "state": "operational",
-   "summary": "Resolved: RUCKUS One Admin Portal Access Disruption"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Admin Portal / North America": {
    "state": "operational",
@@ -104,7 +104,7 @@
   },
   "RUCKUS One / Analytics / Europe": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Analytics / North America": {
    "state": "operational",
@@ -152,7 +152,7 @@
   },
   "RUCKUS One / Licensing / Europe": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Licensing / North America": {
    "state": "operational",
