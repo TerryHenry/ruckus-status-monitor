@@ -96,7 +96,7 @@
   },
   "RUCKUS One / Admin Portal / North America": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Analytics / Asia Pacific": {
    "state": "operational",
@@ -108,7 +108,7 @@
   },
   "RUCKUS One / Analytics / North America": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Authentication / Asia Pacific": {
    "state": "operational",
@@ -120,7 +120,7 @@
   },
   "RUCKUS One / Authentication / North America": {
    "state": "operational",
-   "summary": "Correction - Component Classification"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Connectivity / Asia Pacific": {
    "state": "operational",
@@ -132,7 +132,7 @@
   },
   "RUCKUS One / Connectivity / North America": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Device Management / Asia Pacific": {
    "state": "operational",
@@ -144,7 +144,7 @@
   },
   "RUCKUS One / Device Management / North America": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Licensing / Asia Pacific": {
    "state": "operational",
@@ -156,7 +156,7 @@
   },
   "RUCKUS One / Licensing / North America": {
    "state": "operational",
-   "summary": "Service Restored"
+   "summary": "Maintenance Completed"
   },
   "RUCKUS One / Notifications / Asia Pacific": {
    "state": "operational",
